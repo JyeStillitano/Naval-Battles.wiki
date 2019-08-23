@@ -1,2 +1,2 @@
 ## Overview of the Gameplay
-{Jye}
+{Tristan}
