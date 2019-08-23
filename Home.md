@@ -1,1 +1,1 @@
-Welcome to the 3.1-Pass wiki!
+Welcome to the wiki of the smash hit game NAVAL BATTLES!
