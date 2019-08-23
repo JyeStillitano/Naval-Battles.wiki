@@ -9,6 +9,8 @@ The game screens will consist of multiple states;
 * Game Over Screen
 * Options Screen
 
+***
+
 ### Splash Screen
 The games splash screen will display the games logo with fancy graphics and effects.
 
