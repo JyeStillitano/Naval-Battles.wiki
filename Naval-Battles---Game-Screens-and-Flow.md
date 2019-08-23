@@ -4,6 +4,7 @@
 ***
 
 The game screens will consist of multiple states;
+* Splash Screen
 * Title Screen
 * In-Game Screen
 * Game Over Screen
