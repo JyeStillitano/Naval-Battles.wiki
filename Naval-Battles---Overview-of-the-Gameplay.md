@@ -1,2 +1,2 @@
 ## Overview of the Gameplay
-{Tristan}
+Battle ships is a logic game where each player is tasked with destroying the opponents battleships without being able to see them, the first to do so is victorious, Ships are destroyed when each portion of the ship has been hit. To shoot at an opponents ship a player guesses a location on the game board i.e (A4) and the game notifies the player as to weather or not they've hit a ship or not. The game encourages logical thinking through placement of shots.
