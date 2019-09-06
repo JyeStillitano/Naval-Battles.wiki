@@ -11,11 +11,11 @@
 ## Animations 
 - game over animation 
 - logo related animation 
-- animation played when a ship is sunk
-            * when enemy ship is hit. 
+- animation played when a ship is sunk <br/>
+            * when enemy ship is hit. <br/>
             * when player/friendly ship is hit.   
-- animation played when there is a confirm hit 
-            * when enemy ship is hit. 
+- animation played when there is a confirm hit <br/>
+            * when enemy ship is hit. <br/>
             * when player/friendly ship is hit.  
 
 
