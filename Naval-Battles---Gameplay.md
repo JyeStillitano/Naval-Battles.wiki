@@ -18,17 +18,23 @@ since this will be a turn based game the rules for both the players will be the 
 4. An illegal move would be if a player hits one cell that is already hit, again.  
 
 ## Mechanics 
-  ### legal move : A legal move will be when a player ship is hit or it is missed. 
-  ### Illegal move : When one cell that is already hit is hit again then this would be an illegal move. 
-  ### Enemy ship sunk : When ship's health points equal to enemy hits. 
-  ### Score : the number of enemy ships sunk with the number of friendly ships remaining will form the total score. 
-  ### Types of ships : To make the game more interesting different types of ships can be added to the game which means ships with different health points. 
+  ### legal move 
+A legal move will be when a player ship is hit or it is missed. 
+  ### Illegal move 
+When one cell that is already hit is hit again then this would be an illegal move. 
+  ### Enemy ship sunk 
+When ship's health points equal to enemy hits. 
+  ### Score
+the number of enemy ships sunk with the number of friendly ships remaining will form the total score. 
+  ### Types of ships
+To make the game more interesting different types of ships can be added to the game which means ships with different health points. 
           1. Carrier = 5 
           2. Battleship = 4
           3. Cruiser = 3
           4. Submarine = 2 
           5. Patrol Boat = 1   
-  ### Special abilities [Advanced] : We can also provide special abilities to different classes of ships but that would make the game more complicated so we try to keep the game simple. 
+  ### Special abilities [Advanced] 
+We can also provide special abilities to different classes of ships but that would make the game more complicated so we try to keep the game simple. 
 
 ### Ending the match 
  - if the scores of both the players are tied then the mach will come to a draw but if the score are different then there will always be one winner and the best scenario would be if all the enemy ships are sunk. 
