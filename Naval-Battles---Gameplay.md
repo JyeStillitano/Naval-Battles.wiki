@@ -33,6 +33,7 @@ To make the game more interesting different types of ships can be added to the g
           3. Cruiser = 3
           4. Submarine = 2 
           5. Patrol Boat = 1   
+
   ### Special abilities [Advanced] 
 We can also provide special abilities to different classes of ships but that would make the game more complicated so we try to keep the game simple. 
 
