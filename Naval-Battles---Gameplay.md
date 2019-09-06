@@ -27,10 +27,11 @@ When ship's health points equal to enemy hits.
   ### Score
 the number of enemy ships sunk with the number of friendly ships remaining will form the total score. 
   ### Types of ships
-To make the game more interesting different types of ships can be added to the game which means ships with different health points. 
-          1. Carrier = 5 <br />
-          2. Battleship = 4
-          3. Cruiser = 3
+To make the game more interesting different types of ships can be added to the game which means ships with different health points. <br/>
+          
+          1. Carrier = 5 
+          2. Battleship = 4 
+          3. Cruiser = 3 
           4. Submarine = 2 
           5. Patrol Boat = 1   
 
