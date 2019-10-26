@@ -1,6 +1,6 @@
 {Shiva}
 # GAMEPLAY
-Naval Battles is a classic 2-player turn-based battleship style game.
+Naval Battles is a classic 2-player turn-based battleship style game._**In the actual code it has four files and they work on different states: GameLogic, GameState, GameResources, GameController.**_ 
 ### Starting the match 
 A player will not be able to change the position of the ship once the game starts but they will be able to choose the position when the match starts, that is, arranging the ships along the length of the grid or along the width. After this there will only be the option of fire. the player will only have to choose where to fire and the player who sinks all the enemy ships will win. 
 
